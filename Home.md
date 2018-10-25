@@ -3,7 +3,7 @@
 _Digital currencies for the World Wide Web_
 
 ## About
-WebWallet is an **API specification** for digital currencies on the Web. It is inspired by the principles of logical decentralization and permissionless publishing of the World Wide Web, the use of asymmetric cryptography for independent verification on the Bitcoin protocol, and the notion of information about debts in the form of IOUs.
+WebWallet is an **API specification** for digital currencies on the Web. Its design is inspired by the principles of logical decentralization and permissionless publishing of the World Wide Web, the use of asymmetric cryptography for independent verification on the Bitcoin protocol, and the notion of information about debts in the form of IOUs.
 
 At its core, WebWallet is a set of data structures and algorithms for managing balances using digital signatures. Its design abstractions and generalizations aim to enable the implementation of different currency systems using the same accounting model, in which all state transitions are driven by digitally signed messages that authorize transactions.
 
@@ -34,7 +34,7 @@ WebWallet is **not for making payments**, but digitally signed **promises to pay
 * Diversity over Scarcity.
 
 ### Limitations and Trade-offs
-Since WebWallet is focused on solving the problem of **transaction clearing on the Web**, instead of transaction settlement on the Internet, there are some inherent limitations and trade-offs in terms of immutability and risk management. Thus, WebWallet is not intended to be used as a standalone transactional solution, but as a clearing layer on top of a settlement layer such as Bitcoin.
+Since WebWallet is focused on solving the problem of **transaction clearing on the Web**, instead of transaction settlement on the Internet, there are some inherent limitations and trade-offs in terms of immutability and risk management. Hence, WebWallet is not intended to be used as a standalone transactional solution, but as a clearing layer on top of a settlement layer such as Bitcoin.
 
 * **Proof-of-work**  
 Compared to the hard promises made by a proof-of-work system, WebWallet transaction records are _relatively soft promises_. This is a constraint imposed by the Web being a **logically decentralized information space**, in which independent domains are not likely to reach the scale of an organizationally decentralized (yet logically centralized) payment network like Bitcoin.
