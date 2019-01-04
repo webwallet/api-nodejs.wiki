@@ -5,7 +5,7 @@ _Digital currencies for the World Wide Web_
 ## About
 WebWallet is an **API specification** for digital currencies on the Web. Its design is inspired by the principles of logical decentralization and permissionless publishing of the World Wide Web, the use of asymmetric cryptography for independent verification on the Bitcoin protocol, and the notion of information about debts in the form of IOUs.
 
-At its core, WebWallet is a set of data structures and algorithms for managing balances using digital signatures. Its design abstractions and generalizations aim to enable the implementation of different currency systems using the same accounting model, in which all state transitions are driven by digitally signed messages that authorize transactions.
+At its core, WebWallet is a set of data structures and algorithms for **managing balances using digital signatures**. Its design abstractions and generalizations aim to enable the implementation of different currency systems using the same accounting model, in which all state transitions are driven by digitally signed messages that authorize the creation of new transactions records.
 
 ## Disclaimers
 
