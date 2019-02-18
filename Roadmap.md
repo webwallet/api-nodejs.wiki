@@ -3,6 +3,9 @@
 - [ ] Multi-signature support.
 
 ## Issues
+### Critical
+- [ ] Remove decimal places by default.
 - [ ] Neo4j uniqueness constraint.
-- [ ] Clean up error messages.
 - [ ] Unit tests.
+### Other
+- [ ] Clean up error messages.
