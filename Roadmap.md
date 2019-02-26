@@ -1,6 +1,8 @@
 # CORE
 ## Features
 - [ ] Multi-signature support.
+- [ ] Append-only clearing.
+- [ ] WebSocket server.
 
 ## Issues
 ### Critical
